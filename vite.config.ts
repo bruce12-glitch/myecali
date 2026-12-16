@@ -42,6 +42,9 @@ export default defineConfig(() => {
               }
             }
           }
+          if (fs.existsSync(distDir)) {
+            fs.writeFileSync(path.join(distDir, '.nojekyll'), '');
+          }
         },
       },
     ],

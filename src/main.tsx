@@ -9,6 +9,6 @@ declare global {
   }
 }
 
-window.EXCALIDRAW_ASSET_PATH = new URL("./excalidraw-assets/", window.location.href).href;
+window.EXCALIDRAW_ASSET_PATH = new URL("../excalidraw-assets/", import.meta.url).href;
 
 createRoot(document.getElementById("root")!).render(<App />);
