@@ -1,6 +1,6 @@
 {
   "name": "Excalidraw Notes",
-  "description": "Unrestricted MIT-licensed Excalidraw note-taking workspace with integrated Excalidraw component libraries.",
+  "description": "Excalidraw note-taking workspace with integrated Excalidraw component libraries.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
